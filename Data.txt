@@ -1,0 +1,146 @@
+{
+  "p1_fleet": [
+    {
+      "name": "Admiral Nakhimov",
+      "hull": "SurfaceLight",
+      "rating": "115",
+      "specs": "176+ VLS Cells / 32kts",
+      "active": "True"
+    },
+    {
+      "name": "Kirov",
+      "hull": "SurfaceLight",
+      "rating": "110",
+      "specs": "20x Granit SSM / 31kts",
+      "active": "True"
+    },
+    {
+      "name": "USS Ticonderoga",
+      "hull": "SurfaceLight",
+      "rating": "100",
+      "specs": "122 VLS Cells / 32kts",
+      "active": "True"
+    },
+    {
+      "name": "Type 055 Nanchang",
+      "hull": "SurfaceLight",
+      "rating": "110",
+      "specs": "112 VLS Cells / 30kts",
+      "active": "True"
+    },
+    {
+      "name": "HMS Belfast",
+      "hull": "SurfaceLight",
+      "rating": "95",
+      "specs": "12x 6in Guns / 32kts",
+      "active": "False"
+    },
+    {
+      "name": "Prinz Eugen",
+      "hull": "SurfaceLight",
+      "rating": "100",
+      "specs": "8x 8in Guns / 32kts",
+      "active": "False"
+    },
+    {
+      "name": "USS Zumwalt",
+      "hull": "SurfaceLight",
+      "rating": "95",
+      "specs": "80 VLS / Stealth / 30kts",
+      "active": "True"
+    },
+    {
+      "name": "USS Arleigh Burke",
+      "hull": "SurfaceLight",
+      "rating": "90",
+      "specs": "96 VLS / Aegis / 31kts",
+      "active": "True"
+    },
+    {
+      "name": "HMS Daring (Type 45)",
+      "hull": "SurfaceLight",
+      "rating": "90",
+      "specs": "48 VLS / AAW / 30kts",
+      "active": "True"
+    },
+    {
+      "name": "ROKS Sejong the Great",
+      "hull": "SurfaceLight",
+      "rating": "95",
+      "specs": "128 VLS / Aegis / 30kts",
+      "active": "True"
+    }
+  ],
+  "p2_fleet": [
+    {
+      "name": "Admiral Nakhimov",
+      "hull": "SurfaceLight",
+      "rating": "115",
+      "specs": "176+ VLS Cells / 32kts",
+      "active": "True"
+    },
+    {
+      "name": "Kirov",
+      "hull": "SurfaceLight",
+      "rating": "110",
+      "specs": "20x Granit SSM / 31kts",
+      "active": "True"
+    },
+    {
+      "name": "USS Ticonderoga",
+      "hull": "SurfaceLight",
+      "rating": "100",
+      "specs": "122 VLS Cells / 32kts",
+      "active": "True"
+    },
+    {
+      "name": "Type 055 Nanchang",
+      "hull": "SurfaceLight",
+      "rating": "110",
+      "specs": "112 VLS Cells / 30kts",
+      "active": "True"
+    },
+    {
+      "name": "HMS Belfast",
+      "hull": "SurfaceLight",
+      "rating": "95",
+      "specs": "12x 6in Guns / 32kts",
+      "active": "False"
+    },
+    {
+      "name": "Prinz Eugen",
+      "hull": "SurfaceLight",
+      "rating": "100",
+      "specs": "8x 8in Guns / 32kts",
+      "active": "False"
+    },
+    {
+      "name": "USS Zumwalt",
+      "hull": "SurfaceLight",
+      "rating": "95",
+      "specs": "80 VLS / Stealth / 30kts",
+      "active": "True"
+    },
+    {
+      "name": "USS Arleigh Burke",
+      "hull": "SurfaceLight",
+      "rating": "90",
+      "specs": "96 VLS / Aegis / 31kts",
+      "active": "True"
+    },
+    {
+      "name": "HMS Daring (Type 45)",
+      "hull": "SurfaceLight",
+      "rating": "90",
+      "specs": "48 VLS / AAW / 30kts",
+      "active": "True"
+    },
+    {
+      "name": "ROKS Sejong the Great",
+      "hull": "SurfaceLight",
+      "rating": "95",
+      "specs": "128 VLS / Aegis / 30kts",
+      "active": "True"
+    }
+  ]
+}

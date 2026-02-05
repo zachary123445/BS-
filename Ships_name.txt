@@ -1,0 +1,44 @@
+#Battleship
+Vessel Name,Hull Type,Rating,Tier/Class,Active,Retired
+USS Iowa,Battleship,225,9x16in / 33kts,True,False
+USS Missouri,Battleship,225,9x16in / 33kts,True,False
+USS Arizona,Battleship,185,12x14in / 21kts,True,False
+Yamato,Battleship,250,9x18.1in / 27kts,True,False
+Musashi,Battleship,250,9x18.1in / 27kts,True,False
+Bismarck,Battleship,215,8x15in / 30kts,True,False
+Tirpitz,Battleship,218,8x15in / 30kts,True,False
+HMS Hood,Battleship,205,8x15in / 32kts,True,False
+Vittorio Veneto,Battleship,210,9x15in / 30kts,True,False
+Richelieu,Battleship,212,8x15in / 32kts,True,False
+#Aircraft Carriers
+Vessel Name,Hull Type,Rating,Tier/Class,Active,Retired
+USS Nimitz,Carrier,999,90+ Aircraft / Nuclear,True,False
+USS Gerald R. Ford,Carrier,999,75+ Aircraft / EMALS,True,False
+USS Enterprise (CV-6),Carrier,999,90 Aircraft / WWII,False,True
+USS Enterprise (CVN-65),Carrier,999,60+ Aircraft / Nuclear,False,True
+HMS Queen Elizabeth,Carrier,999,40 Aircraft / STOVL,True,False
+Akagi,Carrier,999,66 Aircraft / IJN,False,True
+JS Izumo,Carrier,999,28 Aircraft / Destroyer-H,True,False
+Charles de Gaulle,Carrier,999,40 Aircraft / Nuclear,True,False
+#Cruisers
+Vessel Name,Hull Type,Rating,Tier/Class,Active,Retired
+Admiral Nakhimov,SurfaceLight,115,176+ VLS Cells / 32kts,True,False
+Kirov,SurfaceLight,110,20x Granit SSM / 31kts,True,False
+USS Ticonderoga,SurfaceLight,100,122 VLS Cells / 32kts,True,False
+Type 055 Nanchang,SurfaceLight,110,112 VLS Cells / 30kts,True,False
+HMS Belfast,SurfaceLight,95,12x 6in Guns / 32kts,False,True
+Prinz Eugen,SurfaceLight,100,8x 8in Guns / 32kts,False,True
+#Destroyers
+Vessel Name,Hull Type,Rating,Tier/Class,Active,Retired
+USS Zumwalt,SurfaceLight,95,80 VLS / Stealth / 30kts,True,False
+USS Arleigh Burke,SurfaceLight,90,96 VLS / Aegis / 31kts,True,False
+HMS Daring (Type 45),SurfaceLight,90,48 VLS / AAW / 30kts,True,False
+ROKS Sejong the Great,SurfaceLight,95,128 VLS / Aegis / 30kts,True,False
+USS Johnston,SurfaceLight,85,5x 5in Guns / 37kts,False,True
+#Submarines
+Vessel Name,Hull Type,Rating,Tier/Class,Active,Retired
+Typhoon,Submarine,80,20x SLBM / 25kts Sub,True,True
+USS Seawolf,Submarine,70,8x Tubes / Stealth / 35kts,True,False
+USS Virginia,Submarine,75,12x VLS / Tactical / 25kts,True,False
+HMS Astute,Submarine,70,6x Tubes / Tomahawk / 30kts,True,False
+U-96,Submarine,65,5x Tubes / Type VIIC / 17kts,False,True

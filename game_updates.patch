@@ -1,0 +1,19 @@
+UPDATES NEEDED FOR game.py:
+
+1. Update draw_attack_indicators function to:
+   - Use new coordinates (-160, 160)
+   - Draw range circle around selected ship
+   - Draw transparent arrow to targets
+   - Show attack range visually
+
+2. Update on_battle_click to:
+   - Toggle selection if same ship clicked again
+   - Deselect and clear attack_targets if clicking same ship
+
+3. Update battle log position to (-220, 160) instead of (-220, 180)
+
+The changes ensure:
+- Full board visibility with TILE_SIZE=16
+- Better attack indicator with arrow and range
+- Toggle selection functionality
+- All coordinates aligned
